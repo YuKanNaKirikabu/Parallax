@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="secret-header">
+    <button id="secret-logo" class="secret-logo" type="button" aria-label="Логотип">YK</button>
+    <button id="editor-toggle" class="editor-toggle" type="button" aria-label="Секретный режим редактора" aria-hidden="true">
+      Режим редакции
+    </button>
+  </header>
+
+  <div id="editor-panel" class="editor-panel" aria-hidden="true">
+    <button id="add-section" type="button">+ Новый раздел</button>
+    <button id="save-content" type="button">Сохранить</button>
+  </div>
+
+  <div id="save-status" class="save-status" aria-live="polite"></div>
+
+  <div id="parallax-world-of-ugg"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
