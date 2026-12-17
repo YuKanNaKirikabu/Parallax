@@ -3,7 +3,7 @@ setlocal EnableExtensions DisableDelayedExpansion
 cd /d "%~dp0" || exit /b 1
 set "PYTHONUNBUFFERED=1"
 set "PYTHONIOENCODING=utf-8"
-set "PORT=5500"
+if not defined PORT set "PORT=5500"
 echo [Parallax] http://127.0.0.1:%PORT%/
 if exist ".venv\Scripts\python.exe" goto :venv
 where python.exe >nul 2>&1
